@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<!-- 
+  ============================================================
+  Web Planning Activity Template | CGT 386 | Spring 2026 — booking.html
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Booking | 2FLY</title>
+
+  <link rel="icon" type="image/png" href="../images/2FLY Logo.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="page-booking">
+
+  <header class="site-header">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <img src="../images/2Fly Sub Logo.png" alt="2FLY logo" />
+      </a>
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="services.html">SERVICES</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="reviews.html">REVIEWS</a></li>
+          <li><a href="booking.html" class="btn nav-btn active">BOOK NOW</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="booking-progress-section">
+    <div class="booking-progress-bar">
+
+      <a href="booking.html" class="progress-step active">
+        <img src="../images/traveler info icon.png" alt="Traveler Info">
+        <span>Traveler Info</span>
+      </a>
+
+      <a href="payment.html" class="progress-step">
+        <img src="../images/payment icon.png" alt="Payment">
+        <span>Payment</span>
+      </a>
+
+      <a href="confirmation.html" class="progress-step">
+        <img src="../images/confirmation icon.png" alt="Confirmation">
+        <span>Confirmation</span>
+      </a>
+
+    </div>
+  </section>
+
+  <main class="booking-page">
+    <div class="container booking-container">
+
+      <section class="booking-form">
+        <h1>Complete Your Booking</h1>
+        <p>Please enter all traveler details to secure your trip.</p>
+
+        <div class="trip-info">
+          <div class="trip-item">
+            <img src="../images/location icon.png" alt="">
+            <div>
+              <p><strong>DESTINATION</strong></p>
+              <p>Miami, Florida</p>
+            </div>
+          </div>
+
+          <div class="trip-item">
+            <img src="../images/white calendar icon.png" alt="">
+            <div>
+              <p><strong>TRAVEL DATES</strong></p>
+              <p>May 20 - May 27, 2026</p>
+            </div>
+          </div>
+
+          <div class="trip-item">
+            <img src="../images/person icon.png" alt="">
+            <div>
+              <p><strong>TRAVELERS</strong></p>
+              <p>2 Adults</p>
+            </div>
+          </div>
+
+          <div class="trip-item">
+            <img src="../images/star icon.png" alt="">
+            <div>
+              <p><strong>PACKAGE</strong></p>
+              <p>All-Inclusive Miami</p>
+            </div>
+          </div>
+        </div>
+
+        <form>
+          <h3>Lead Traveler</h3>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>First Name <span>*</span></label>
+              <input type="text" placeholder="Enter first name" required>
+            </div>
+
+            <div class="form-group">
+              <label>Last Name <span>*</span></label>
+              <input type="text" placeholder="Enter last name" required>
+            </div>
+
+            <div class="form-group">
+              <label>Email Address <span>*</span></label>
+              <input type="email" placeholder="Enter email address" required>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number <span>*</span></label>
+              <input type="tel" placeholder="Enter phone number" required>
+            </div>
+
+            <div class="form-group">
+              <label>Date of Birth <span>*</span></label>
+              <input type="text" placeholder="MM/DD/YYYY">
+            </div>
+
+            <div class="form-group">
+              <label>Gender <span>*</span></label>
+              <select>
+                <option>Select</option>
+                <option>Male</option>
+                <option>Female</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="additional-heading">
+            <h3>
+              <img src="../images/person icon.png" alt="">
+              ADDITIONAL TRAVELERS
+            </h3>
+
+            <button type="button" class="add-traveler-btn" onclick="addTraveler()">
+              + Add Another Traveler
+            </button>
+          </div>
+
+          <div id="additionalTravelers">
+            <div class="traveler-block">
+              <p class="traveler-label">
+                <img src="../images/person icon.png" alt="">
+                Traveler 2
+              </p>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label>First Name <span>*</span></label>
+                  <input type="text" placeholder="Enter first name">
+                </div>
+
+                <div class="form-group">
+                  <label>Last Name <span>*</span></label>
+                  <input type="text" placeholder="Enter last name">
+                </div>
+
+                <div class="form-group">
+                  <label>Date of Birth <span>*</span></label>
+                  <input type="text" placeholder="MM/DD/YYYY">
+                </div>
+
+                <div class="form-group">
+                  <label>Gender <span>*</span></label>
+                  <select>
+                    <option>Select</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <h3>Special Requests (Optional)</h3>
+          <p class="request-note">Let us know if you have any special requests or accommodations.</p>
+          <textarea placeholder="Enter your requests here..."></textarea>
+
+          <div class="booking-btn-row">
+            <div class="secure-note">
+              <img src="../images/orange lock icon.png" alt="">
+              <span>Your information is secure and encrypted.</span>
+            </div>
+
+            <a href="payment.html" class="btn booking-btn">
+              Continue to Payment →
+            </a>
+          </div>
+        </form>
+      </section>
+
+      <aside class="booking-summary">
+        <h3>YOUR PACKAGE SUMMARY</h3>
+
+        <div class="summary-item">
+          <img src="../images/airplane-sunset.jpg" alt="Plane">
+          <div>
+            <p class="summary-label">FLIGHT</p>
+            <h4>New York (JFK) → Miami (MIA)</h4>
+            <p>May 20, 2026 • 8:15AM - 11:35AM <span>3h 20m</span></p>
+            <p>JetBlue • Business • Nonstop</p>
+
+            <details class="summary-details">
+              <summary>View Details</summary>
+              <p>Includes roundtrip flight, carry-on bag, and nonstop service.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="summary-item">
+          <div class="van-image-box">
+            <img src="../images/selective-focus-shot-asphalt-road-rural-area.jpg" class="van-bg" alt="Road background">
+            <img src="../images/black sprinter van.png" class="van-top" alt="Sprinter van">
+          </div>
+
+          <div>
+            <p class="summary-label">SPRINTER VAN</p>
+            <h4>Private Black Sprinter Van</h4>
+            <p>Airport pickup • wheelchair accessible</p>
+            <p>Up to 12 passengers</p>
+
+            <details class="summary-details">
+              <summary>View Details</summary>
+              <p>Includes private airport pickup, wheelchair accessibility, and space for up to 12 passengers.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="summary-item">
+          <img src="../images/luxury-holiday-home.jpg" alt="Oceanfront Villa">
+
+          <div>
+            <p class="summary-label">VILLA STAY</p>
+            <h4>Oceanfront Villa Miami</h4>
+            <p>7 Nights • 3 Bedrooms • Ocean View</p>
+            <p>Private pool • Chef included</p>
+
+            <details class="summary-details">
+              <summary>View Details</summary>
+              <p>Includes 7-night villa stay, ocean view, private pool, chef service, and 3 bedrooms.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="price-breakdown">
+          <h3>PRICE BREAKDOWN</h3>
+
+          <p><span>Roundtrip Flight (2 Adults)</span><strong>$720.00</strong></p>
+          <p><span>Private Sprinter Van (7 Days)</span><strong>$450.00</strong></p>
+          <p><span>Villa Stay (7 Nights)</span><strong>$975.00</strong></p>
+          <p><span>Taxes & Fees</span><strong>$126.60</strong></p>
+          <p><span>Discount</span><strong class="discount">- 15% OFF</strong></p>
+
+          <div class="total-line">
+            <span>TOTAL FOR 2 ADULTS</span>
+            <strong>$1,930.86 <small>USD</small></strong>
+          </div>
+        </div>
+
+        <div class="security-box">
+          <div class="security-item">
+            <img src="../images/shield icon.png" alt="Shield icon">
+            <div>
+              <h4>Best Price Guarantee</h4>
+              <p>We guarantee you the best value for your trip.</p>
+            </div>
+          </div>
+
+          <div class="security-item">
+            <img src="../images/headphone icon.png" alt="Support icon">
+            <div>
+              <h4>24/7 VIP Support</h4>
+              <p>Our team is here for you before, during, and after your trip.</p>
+            </div>
+          </div>
+
+          <div class="security-item">
+            <img src="../images/orange lock icon.png" alt="Lock icon">
+            <div>
+              <h4>Secure Booking</h4>
+              <p>Your information and payments are always safe and secure.</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 2FLY. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    let travelerCount = 2;
+
+    function addTraveler() {
+      travelerCount++;
+
+      const container = document.getElementById("additionalTravelers");
+
+      const newTraveler = document.createElement("div");
+      newTraveler.classList.add("traveler-block");
+
+      newTraveler.innerHTML = `
+        <p class="traveler-label">
+          <img src="../images/person icon.png" alt="">
+          Traveler ${travelerCount}
+        </p>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name <span>*</span></label>
+            <input type="text" placeholder="Enter first name">
+          </div>
+
+          <div class="form-group">
+            <label>Last Name <span>*</span></label>
+            <input type="text" placeholder="Enter last name">
+          </div>
+
+          <div class="form-group">
+            <label>Date of Birth <span>*</span></label>
+            <input type="text" placeholder="MM/DD/YYYY">
+          </div>
+
+          <div class="form-group">
+            <label>Gender <span>*</span></label>
+            <select>
+              <option>Select</option>
+              <option>Male</option>
+              <option>Female</option>
+            </select>
+          </div>
+        </div>
+      `;
+
+      container.appendChild(newTraveler);
+    }
+  </script>
+
+</body>
+</html>
