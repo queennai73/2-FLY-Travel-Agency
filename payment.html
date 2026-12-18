@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<!-- 
+  ============================================================
+  STUDENT WEBSITE TEMPLATE — payment.html (PAYMENT PAGE)
+  ============================================================
+  CHECKLIST FOR THIS PAGE:
+  ✅ Document Declaration
+  ✅ Page Title
+  ✅ Favicon
+  ✅ Navigation
+  ✅ Booking Progress Bar
+  ✅ Payment Form
+  ✅ Trip Summary
+  ✅ Footer Link Flow
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Payment | 2FLY</title>
+
+  <link rel="icon" type="image/png" href="../images/2FLY Logo.png" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="page-payment">
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container">
+
+      <a href="../index.html" class="logo">
+        <img src="../images/2Fly Sub Logo.png" alt="2FLY logo" />
+      </a>
+
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="services.html">SERVICES</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="reviews.html">REVIEWS</a></li>
+          <li><a href="booking.html" class="btn btn-primary nav-btn">BOOK NOW</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- PROGRESS BAR -->
+  <section class="booking-progress-section">
+    <div class="booking-progress-bar">
+
+      <a href="booking.html" class="progress-step">
+        <img src="../images/grey traveler icon.png" alt="Traveler Info">
+        <span>Traveler Info</span>
+      </a>
+
+      <a href="payment.html" class="progress-step active">
+        <img src="../images/orange payment icon.png" alt="Payment">
+        <span>Payment</span>
+      </a>
+
+      <a href="confirmation.html" class="progress-step">
+        <img src="../images/confirmation icon.png" alt="Confirmation">
+        <span>Confirmation</span>
+      </a>
+
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <section class="payment-section">
+      <div class="container">
+
+        <h1 class="payment-title">Payment & Review</h1>
+        <p class="payment-subtitle">Miami • May 20 - May 27, 2026 • 2 Adults</p>
+
+        <div class="payment-box">
+
+          <!-- LEFT PAYMENT FORM -->
+          <div class="payment-form">
+
+            <h3>Payment Details</h3>
+
+            <div class="form-group">
+              <label>Card Number</label>
+
+              <div class="card-input-container">
+                <input type="text" placeholder="1234 5678 9012 3456">
+
+                <div class="card-logos">
+                  <img src="../images/visa.png" alt="Visa">
+                  <img src="../images/mastercard.png" alt="Mastercard">
+                  <img src="../images/american express 1.png" alt="American Express">
+                </div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label>Expiration Date</label>
+                <input type="text" placeholder="MM/YY">
+              </div>
+
+              <div class="form-group">
+                <label>CVV</label>
+                <input type="text" placeholder="123">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Name on Card</label>
+              <input type="text" placeholder="John Doe">
+            </div>
+
+            <div class="secure-section">
+              <div class="secure-note">
+                <img src="../images/orange lock icon.png" alt="Lock icon">
+                <span>Your information is secure and encrypted.</span>
+              </div>
+
+              <a href="booking.html" class="back-link">
+                ← Back to Traveler Info
+              </a>
+            </div>
+
+          </div>
+
+          <!-- RIGHT TRIP SUMMARY -->
+          <div class="payment-summary">
+
+            <h3>Trip Summary</h3>
+
+            <!-- FLIGHT -->
+            <div class="summary-item">
+              <img src="../images/plane icon.png" class="summary-icon" alt="Flight icon">
+
+              <div>
+                <p class="summary-label">FLIGHT</p>
+                <h4>New York → Miami</h4>
+                <p>JetBlue • Business • Nonstop</p>
+                 <p>Roundtrip flight for 2 adults with nonstop service to Miami.</p>
+
+               <details class="summary-details">
+  <summary>View Details</summary>
+
+  <div class="details-content">
+    <p>Departure: New York (JFK)</p>
+    <p>Arrival: Miami (MIA)</p>
+    <p>Time: 8:15AM – 11:35AM</p>
+    <p>Duration: 3h 20m</p>
+    <p>Class: Business</p>
+  </div>
+</details>
+
+                </details>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- TRANSPORT -->
+            <div class="summary-item">
+              <img src="../images/black sprinter van.png" class="summary-icon" alt="Transport icon">
+
+              <div>
+                <p class="summary-label">TRANSPORT</p>
+                <h4>PRIVATE BLACK SPRINTER VAN</h4>
+                <p>
+                  Airport Pickup<br>
+                  Wheelchair Accessibility<br>
+                  Up to 12 passengers
+                </p>
+
+             <details class="summary-details">
+  <summary>View Details</summary>
+
+  <div class="details-content">
+    <p>Private luxury sprinter van</p>
+    <p>Airport pickup included</p>
+    <p>Wheelchair accessible</p>
+    <p>Fits up to 12 passengers</p>
+  </div>
+</details>
+                  
+                </details>
+              </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- STAY -->
+            <div class="summary-item">
+              <img src="../images/palm tree icon.png" class="summary-icon" alt="Stay icon">
+
+              <div>
+                <p class="summary-label">STAY</p>
+                <h4>OCEANFRONT VILLA</h4>
+                <p>
+                  7 Nights • 3 Bedroom • Ocean View<br>
+                  Private Pool • Chef Included
+                </p>
+                 <p>Includes a 7-night oceanfront villa stay with private pool and chef service.</p>
+
+               <details class="summary-details">
+  <summary>View Details</summary>
+
+  <div class="details-content">
+    <p>Oceanfront villa</p>
+    <p>7-night stay</p>
+    <p>3 bedrooms</p>
+    <p>Private pool + chef included</p>
+  </div>
+</details>
+                
+             
+
+            <div class="divider"></div>
+
+            <!-- PRICE -->
+            <div class="price-row">
+              <span>Subtotal</span>
+              <strong>$1,804.26</strong>
+            </div>
+
+            <div class="price-row">
+              <span>Taxes & Fees</span>
+              <strong>$126.60</strong>
+            </div>
+
+            <div class="divider"></div>
+
+            <div class="total-row">
+              <span>Total</span>
+              <strong>$1,930.86</strong>
+            </div>
+
+            <a href="confirmation.html" class="btn btn-primary pay-btn">
+              Pay $1,930.86
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
