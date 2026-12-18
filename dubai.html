@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<!-- 
+  ============================================================
+  STUDENT WEBSITE TEMPLATE — dubai.html (DUBAI PACKAGE PAGE)
+  ============================================================
+  CHECKLIST FOR THIS PAGE:
+  ✅ Document Declaration (<!DOCTYPE html>)
+  ✅ Page Title (unique to this page)
+  ✅ Favicon
+  ✅ Background Color / Background Image
+  ✅ Navigation with Active Link
+  ✅ Branding / Logo
+  ✅ Header / H1
+  ✅ Body Text
+  ✅ Images / Media
+  ✅ Footer with Active Links
+  ✅ CSS Flexbox Components
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dubai Vacation Package | 2FLY</title>
+
+  <link rel="icon" type="image/png" href="../images/2FLY Logo.png" />
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="page-dubai">
+
+  <!-- ======================================================
+       HEADER & NAVIGATION
+  ====================================================== -->
+  <header class="site-header">
+    <div class="container">
+
+      <a href="index.html" class="logo">
+        <img src="../images/2Fly Sub Logo.png" alt="2FLY logo">
+      </a>
+
+      <!-- NAV: Services link is active because this is a package page -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="services.html" class="active">SERVICES</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="reviews.html">REVIEWS</a></li>
+          <li><a href="booking.html" class="book-btn">BOOK NOW</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- ======================================================
+       MAIN CONTENT
+  ====================================================== -->
+  <main class="miami-main">
+
+    <!-- PAGE HEADER ------------------------------------------ -->
+    <section class="miami-left">
+
+      <h1>Your Dubai Getaway</h1>
+
+      <p class="trip-details">
+        June 16 &nbsp; • &nbsp; June 26, 2026 &nbsp; | &nbsp; 4 Adults &nbsp; &nbsp; 8 Children &nbsp; | &nbsp; 10 Nights
+      </p>
+
+      <h2>Your all-in-one luxury package includes:</h2>
+
+
+      <!-- PACKAGE ITEM 1: FLIGHT ----------------------------- -->
+      <article class="package-card">
+        <img src="../images/airplane-sunset.jpg" alt="Airplane flight to Miami">
+
+        <div class="package-text">
+          <p class="package-label">FLIGHT</p>
+          <h3>California (LAX) → Dubai (DXB)</h3>
+          <p>June 16, 2026 &nbsp; • &nbsp; 5:19PM - 9:09AM &nbsp; <u>15h 50m</u></p>
+          <p>Emirates &nbsp; • &nbsp; First Class &nbsp; • &nbsp; Nonstop</p>
+          <details class="package-details">
+  <summary>View Details</summary>
+
+  <div class="details-content">
+    <p><strong>Airline:</strong> Emirates</p>
+    <p><strong>Includes:</strong> Round-trip flight, carry-on bag, and nonstop service.</p>
+    <p><strong>Travel Time:</strong> 15h 50m</p>
+  </div>
+</details>
+        </div>
+      </article>
+
+
+      <!-- PACKAGE ITEM 2: VAN -------------------------------
+      ------------------------------------------------------- -->
+      <article class="package-card">
+
+        <div class="van-image-box">
+          <img src="../images/selective-focus-shot-asphalt-road-rural-area.jpg" alt="Miami road background" class="van-bg">
+          <img src="../images/black sprinter van.png" alt="Private black sprinter van" class="van-top">
+        </div>
+
+        <div class="package-text">
+          <p class="package-label">SPRINTER VAN</p>
+          <h3>Private Black Sprinter Van</h3>
+          <p>Airport pickup &nbsp; • &nbsp; wheelchair accessible</p>
+          <p>Up to 12 passengers</p>
+          <details class="package-details">
+  <summary>View Details</summary>
+
+  <div class="details-content">
+    <p><strong>Vehicle:</strong> Private black sprinter van</p>
+    <p><strong>Includes:</strong> Airport pickup, wheelchair accessibility, and space for up to 12 passengers.</p>
+    <p><strong>Pickup:</strong> Dubai International Airport</p>
+  </div>
+</details>
+        </div>
+      </article>
+
+
+      <!-- PACKAGE ITEM 3: VILLA ------------------------------ -->
+      <article class="package-card">
+        <img src="../images/luxury-holiday-home.jpg" alt="Oceanfront villa in Miami">
+
+        <div class="package-text">
+          <p class="package-label">VILLA STAY</p>
+          <h3>JBR Premium Oasis</h3>
+          <p>10 Nights &nbsp; • &nbsp; 8 Bedrooms &nbsp; • &nbsp; Sea View</p>
+          <p>Private pool &nbsp; • &nbsp; Gym • &nbsp; Elevator</p>
+         <details class="package-details">
+  <summary>View Details</summary>
+
+  <div class="details-content">
+    <p><strong>Stay:</strong> JBR Premium Oasis in Dubai</p>
+    <p><strong>Includes:</strong> 10 nights, 8 bedrooms, private pool, sea view, and chef service.</p>
+    <p><strong>Best For:</strong> Families, friend groups, and luxury getaways.</p>
+  </div>
+</details>
+        </div>
+      </article>
+
+    </section>
+
+
+    <!-- PACKAGE TOTAL / PRICE CARD --------------------------- -->
+    <aside class="miami-right">
+
+      <p class="package-tag">All-inclusive Package</p>
+
+      <div class="total-card">
+        <h2>PACKAGE TOTAL</h2>
+
+        <p class="old-price">$7,918.80</p>
+        <p class="new-price">$6,599</p>
+        <p>Total for 12 Adults</p>
+
+        <hr>
+
+        <ul>
+          <li><span class="check">✓</span> Roundtrip Flight</li>
+          <li><span class="check">✓</span> Private Sprinter Van</li>
+          <li><span class="check">✓</span> 10-Night Villa Stay</li>
+          <li><span class="check">✓</span> VIP Support</li>
+          <li><span class="check">✓</span> 20% off Discount</li>
+        </ul>
+
+        <a href="booking.html" class="package-btn">Book This Package</a>
+      </div>
+
+    </aside>
+
+  </main>
+
+  <div class="regenerate-container">
+  <a href="services.html" class="regenerate-btn">
+    <-Regenerate
+  </a>
+</div>
+
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 2FLY. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
