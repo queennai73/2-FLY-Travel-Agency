@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!-- 
+  ============================================================
+  Web Planning Activity Template | CGT 386 | Spring 2026 — index.html (HOME PAGE)
+  ============================================================
+  CHECKLIST FOR THIS PAGE:
+  ✅ Document Declaration (<!DOCTYPE html>)
+  ✅ Page Title
+  ✅ Favicon
+  ✅ Background Color (--bg-home, set via body class)
+  ✅ Navigation with Active Link
+  ✅ Branding / Logo area
+  ✅ Header / H1
+  ✅ Body Text
+  ✅ Images / Media
+  ✅ Footer with Active Links
+  ✅ CSS Flexbox Components
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- PAGE TITLE: Change this for every page -->
+  <title>Home | 2FLY</title>
+
+  <!-- FAVICON: Replace favicon.png with your own icon file -->
+  <link rel="icon" type="image/png" href="images/2FLY Logo.png" />
+
+  <!-- GOOGLE FONT: MONTSERRAT -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- STYLESHEET -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!--
+  PAGE CLASS: Sets the background color for this page.
+  Use:  page-home | page-about | page-services | page-contact
+  Colors are set in css/style.css under "Page Background Colors"
+-->
+<body class="page-home">
+
+  <!-- ======================================================
+       HEADER & NAVIGATION
+       Flexbox: space-between (logo left, nav right)
+  ====================================================== -->
+  <header class="site-header">
+    <div class="container">
+
+      <!-- LOGO: Replace logo.svg with your Illustrator-exported logo -->
+      <a href="index.html" class="logo">
+        <img src="images/2Fly Sub Logo.png" alt="2FLY logo" />
+        <span class="logo-text">2FLY</span>
+      </a>
+
+      <!-- NAV: Add "active" class to the current page's link -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="active">HOME</a></li>
+          <li><a href="pages/about.html">ABOUT</a></li>
+          <li><a href="pages/services.html">SERVICES</a></li>
+          <li><a href="pages/contact.html">CONTACT</a></li>
+          <li><a href="pages/reviews.html">REVIEWS</a></li>
+          <li><a href="pages/booking.html" class="btn btn-primary nav-btn">BOOK NOW</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <!-- ======================================================
+       MAIN CONTENT
+  ====================================================== -->
+  <main>
+
+    <!-- HERO SECTION ----------------------------------------
+         Flexbox: two-column (text left, image right)
+    --------------------------------------------------------- -->
+    <section class="hero">
+      <div class="container hero-container">
+
+        <div class="hero-container">
+
+        <!-- DARK OVERLAY BOX -->
+        <div class="overlay-box">
+
+          <!-- RIGHT: Hero Image -->
+          <img src="images/Plane.png" alt="Airplane flying forward" class="plane-img" />
+
+          <!-- LEFT: Hero Text -->
+          <div class="hero-text">
+            <h1>FLY SMARTER. <span>TRAVEL BETTER.</span></h1>
+            <p>
+              Premium travel solutions for those who demand efficiency, comfort, and style
+            </p>
+
+            <!-- Buttons: flex-row keeps them side-by-side -->
+            <div class="flex-row flex-center">
+              <a href="pages/booking.html" class="btn btn-primary hero-btn">BOOK NOW</a>
+            </div>
+          </div>
+
+          <!-- FEATURE CARDS SECTION --------------------------------
+               Flexbox: card-grid (wraps to equal columns)
+          --------------------------------------------------------- -->
+          <section class="section packages-section">
+            <div class="container">
+
+              <!-- CARD GRID: 3 equal cards using flexbox -->
+              <div class="card-grid">
+
+                <!-- Card 1 -->
+                <article class="card">
+                  <h3>Miami Package</h3>
+                  <div class="card-image">
+                    <img src="images/miami.png" alt="Miami travel package" />
+                    <div class="card-overlay">
+                      <h4>MIAMI</h4>
+                      <p>Enjoy an all-inclusive premium experience trip to Miami, FL for 1 week</p>
+                    <a href="pages/miami.html" class="btn btn-primary btn-small">LEARN MORE</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card">
+                  <h3>Dubai Package</h3>
+                  <div class="card-image">
+                    <img src="images/dubai.png" alt="Dubai travel package" />
+                    <div class="card-overlay">
+                      <h4>DUBAI</h4>
+                      <p>Luxury experience at discounted price</p>
+                      <a href="pages/dubai.html" class="btn btn-primary btn-small">LEARN MORE</a>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card">
+                  <h3>Ibiza Package</h3>
+                  <div class="card-image">
+                    <img src="images/ibiza.png" alt="Ibiza travel package" />
+                    <div class="card-overlay">
+                      <h4>IBIZA</h4>
+                      <p>Exquisite villa and package deal for 40% off</p>
+                      <a href="pages/ibiza.html" class="btn btn-primary btn-small">LEARN MORE</a>
+                    </div>
+                  </div>
+                </article>
+
+              </div>
+              <!-- END CARD GRID -->
+
+            </div>
+          </section>
+          <!-- END FEATURE CARDS -->
+
+
+          <!-- CALL TO ACTION TEXT -------------------------------- -->
+          <section class="section bg-primary">
+            <div class="container text-center">
+              <h2 class="text-white">READY TO TAKE OFF?</h2>
+              <p class="text-white mb-md">
+                Experience travel elevated-book your next journey with 2FLY today.
+              </p>
+            </div>
+          </section>
+          <!-- END CTA TEXT -->
+
+        </div>
+        <!-- END OVERLAY BOX -->
+
+
+        <!-- BOTTOM BOOK BUTTON OUTSIDE OVERLAY -------------------- -->
+        <div class="bottom-book">
+          <a href="booking.html" class="btn btn-primary bottom-btn">BOOK NOW</a>
+        </div>
+        <!-- END BOTTOM BOOK BUTTON -->
+
+      </div>
+    </section>
+    <!-- END HERO -->
+
+  </main>
+
+
+  <!-- ======================================================
+       FOOTER
+       Flexbox: footer-grid (multi-column layout)
+  ====================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Footer Col 1: Brand Info -->
+        <div class="footer-col footer-brand">
+          <img src="images/2Fly Sub Logo.png" alt="2FLY logo" class="footer-logo" />
+          <p>EST. 2026</p>
+        </div>
+
+        <!-- Footer Col 2: Quick Links -->
+        <div class="footer-col footer-links">
+          <a href="tel:+15551234567">+1 (555) 123-4567</a>
+          <a href="index.html">Home</a>
+          <a href="pages/services.html">Services</a>
+          <a href="pages/contact.html">Contact</a>
+          <a href="pages/reviews.html">Reviews</a>
+        </div>
+
+        <!-- Footer Col 3: Social Links -->
+       <div class="footer-social">
+
+        <!-- Facebook -->
+        <a href="https://www.facebook.com" target="_blank">
+        <img src="images/white facebook icon.png" alt="Facebook"></a>
+
+        <!-- Twitter (X) -->
+        <a href="https://www.twitter.com" target="_blank">
+        <img src="images/twitter icon.png" alt="Twitter"></a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com" target="_blank">
+        <img src="images/white ig icon.png" alt="Instagram"></a>
+        <p>©2026. All rights reserved</p>
+        </div>
+
+      </div>
+      <!-- END FOOTER GRID -->
+
+    </div>
+  </footer>
+  <!-- END FOOTER -->
+
+</body>
+</html>
