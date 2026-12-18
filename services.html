@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<!-- 
+  ============================================================
+  STUDENT WEBSITE TEMPLATE — services.html (SERVICES PAGE)
+  ============================================================
+  CHECKLIST FOR THIS PAGE:
+  ✅ Document Declaration (<!DOCTYPE html>)
+  ✅ Page Title (unique to this page)
+  ✅ Favicon
+  ✅ Background Color (--bg-services / page-services)
+  ✅ Navigation with Active Link (Services is active)
+  ✅ Branding / Logo
+  ✅ Header / H1
+  ✅ Body Text
+  ✅ Images / Media
+  ✅ Footer with Active Links
+  ✅ CSS Flexbox Components
+  ============================================================
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Services | 2FLY</title>
+
+  <link rel="icon" type="image/png" href="../images/2FLY Logo.png" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+
+<body class="page-services">
+
+  <!-- ======================================================
+       HEADER & NAVIGATION
+  ====================================================== -->
+  <header class="site-header">
+    <div class="container">
+
+      <a href="../index.html" class="logo">
+        <img src="../images/2Fly Sub Logo.png" alt="2FLY logo" />
+      </a>
+
+      <!-- NAV: "Services" link has the active class on this page -->
+      <nav class="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="about.html">ABOUT</a></li>
+          <li><a href="services.html" class="active">SERVICES</a></li>
+          <li><a href="contact.html">CONTACT</a></li>
+          <li><a href="reviews.html">REVIEWS</a></li>
+          <li><a href="booking.html" class="book-btn">BOOK NOW</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- ======================================================
+       MAIN CONTENT
+  ====================================================== -->
+  <main class="services-hero">
+
+    <!-- PAGE HEADER ------------------------------------------ -->
+    <section class="hero-info">
+      <h4>VACATION PACKAGES</h4>
+
+      <h1>Your trip. All in one place.</h1>
+
+      <p>
+        Premium flights, luxury cars and stays-<br />
+        customized for your perfect getaway.
+      </p>
+
+      <div class="service-icons">
+
+        <div class="icon-item">
+          <img src="../images/plane icon.png" alt="Flights icon" />
+          <span>Flights</span>
+        </div>
+
+        <div class="icon-item">
+          <img src="../images/car icon.png" alt="Car rentals icon" />
+          <span>Car Rentals</span>
+        </div>
+
+        <div class="icon-item">
+          <img src="../images/bed icon.png" alt="Stays icon" />
+          <span>Stays</span>
+        </div>
+
+        <div class="icon-item">
+          <img src="../images/map icon.png" alt="Itineraries icon" />
+          <span>Itineraries</span>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SERVICES FORM ----------------------------------------
+         Flexbox: travel package form
+    --------------------------------------------------------- -->
+    <section class="trip-box">
+
+      <div class="trip-title">
+        <h2>Tell us about your trip</h2>
+        <span>Select your perfect package</span>
+      </div>
+
+      <div class="form-row">
+      <div class="form-group destination-box">
+  <label for="packageSelect">Destination</label>
+
+  <div class="input-icon">
+    <img src="../images/location icon.png" alt="location icon">
+    <select id="packageSelect">
+      <option value="">Select your destination</option>
+      <option value="miami.html">Miami Package</option>
+      <option value="dubai.html">Dubai Package</option>
+      <option value="ibiza.html">Ibiza Package</option>
+    </select>
+  </div>
+</div>
+
+    <div class="form-group departing-box">
+  <label for="departing">Departing From</label>
+
+  <div class="input-icon">
+    <img src="../images/plane icon.png" alt="white plane icon">
+    <input id="departing" type="text" placeholder="City or airport" />
+  </div>
+</div>
+
+    <div class="form-group">
+  <label for="checkin">Check-in</label>
+
+  <div class="input-icon calendar">
+    <img src="../images/white calendar icon.png" alt="white calendar icon">
+    <input id="checkin" type="text" placeholder="mm/dd/yyyy" />
+  </div>
+</div>
+
+     <div class="form-group">
+  <label for="checkout">Check-out</label>
+
+  <div class="input-icon calendar">
+    <img src="../images/white calendar icon.png" alt="white calendar icon">
+    <input id="checkout" type="text" placeholder="mm/dd/yyyy" />
+  </div>
+</div>
+
+     <div class="form-group">
+  <label for="travelers">Travelers</label>
+
+  <div class="input-icon">
+    <img src="../images/person icon.png" alt="travelers icon">
+    <select id="travelers">
+      <option>2 Adults</option>
+      <option>1 Adult</option>
+      <option>3 Adults</option>
+      <option>4 Adults</option>
+    </select>
+  </div>
+</div>
+
+     <div class="form-group">
+  <label for="length">Trip Length</label>
+
+  <div class="input-icon">
+    <img src="../images/moon icon.png" alt="night icon">
+    <select id="length">
+      <option>7 Nights</option>
+      <option>14 Nights</option>
+      <option>10 Nights</option>
+    </select>
+  </div>
+</div>
+
+<div class="form-row small-row"></div>
+      <button onclick="goToPackage()" class="find-btn">Find My Package</button>
+
+    </section>
+    <!-- END SERVICES FORM -->
+
+  </main>
+
+
+  <!-- ======================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 2FLY. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- SCRIPT -->
+  <script>
+    function goToPackage() {
+      var packagePage = document.getElementById("packageSelect").value;
+
+      if (packagePage == "") {
+        alert("Please select a package.");
+      } else {
+        window.location.href = packagePage;
+      }
+    }
+  </script>
+
+</body>
+</html>
